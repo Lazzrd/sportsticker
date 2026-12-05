@@ -6,8 +6,9 @@
                 {
                     "type" : "full",
                     "messages" : [
-                        "You're watching the iRacing GTE Sprint Series on FTN",
-                        "Make sure to like and subscribe if you enjoy the content you are seeing on the FTN YouTube channel"
+                        "You're watching the iRacing Car of Yesterday All-Star Race on FTN",
+                        "Make sure to like and subscribe if you enjoy the content you are seeing on the FTN YouTube channel",
+                        "Shoutout to High Velocity TV on YouTube for the overlay"
                     ]
                 }
             ]
@@ -106,21 +107,7 @@
                     "badgeColor" : "#0655f8",
                     "badgeText" : "Results",
                     "messages" : [
-                        "1. Athor | 2. Saastamoinen -35.944 | 3. Barker -44.869 | 4. Brough -1:10.219 | 5. Khan -1:15.517 | 6. Matthies -1"
-                    ]
-                }
-            ]
-        ]
-    },
-    {
-        "topic" : "CoY",
-        "items" : [
-             [
-                {
-                    "type" : "full",
-                    "messages" : [
-                        "CoY All-Star Race Live on FTN, Saturday December 5th at 8:25 PM ET",
-                        "Shoutout to High Velocity TV on YouTube for the overlay"
+                        "1. Saharov | 2. Athor -0.574 | 3. Cameron -2.376 | 4. Brough -22.390 | 5. Saastamoinen -22.911 | 6. Shutenko -52.921 | 7. Crowley -53.812 | 8. Khan -54.121 | 9. La Fisca -1:09.796 | 10. Matthies -1:09.955"
                     ]
                 }
             ]
@@ -177,6 +164,20 @@
                     "badgeText" : "Results",
                     "messages" : [
                         "1. Thurston | 2. Weeks -5.461 | 3. Benton -7.313 | 4. Clarino -12.528 | 5. Drucker -13.378 | 6. Drake -15.358 | 7. Holmes -19.899 | 8. Gorrell -26.174 | 9. Kallhoff -27.380 | 10. Rahman -29.222"
+                    ]
+                }
+            ]
+        ]
+    },
+    {
+        "topic" : "CoY",
+        "items" : [
+             [
+                {
+                    "type" : "full",
+                    "messages" : [
+                        "CoY All-Star Race Live on FTN, Saturday December 5th at 8:25 PM ET",
+                        "Shoutout to High Velocity TV on YouTube for the overlay"
                     ]
                 }
             ]
