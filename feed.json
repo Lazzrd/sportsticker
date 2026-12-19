@@ -6,9 +6,8 @@
                 {
                     "type" : "full",
                     "messages" : [
-                        "You're watching the iRacing Car of Yesterday All-Star Race on FTN",
-                        "Make sure to like and subscribe if you enjoy the content you are seeing on the FTN YouTube channel",
-                        "Shoutout to High Velocity TV on YouTube for the overlay"
+                        "You're watching the iRacing GTE Sprint Series on FTN",
+                        "Make sure to like and subscribe if you enjoy the content you are seeing on the FTN YouTube channel"
                     ]
                 }
             ]
@@ -21,7 +20,8 @@
                 {
                     "type" : "full",
                     "messages" : [
-                        "Live on FTN, Thursdays at 19:00 GMT"
+                        "Live on FTN, Thursdays at 19:00 GMT",
+                        "Next week will be Saturday at 19:00 GMT"
                     ]
                 }
             ],  
@@ -31,83 +31,17 @@
                     "badgeColor" : "#0C280D",
                     "badgeText" : "Schedule",
                     "messages" : [
-                        "See you in 2027 S1!"
-                    ]
-                }
-            ],
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#29A302",
-                    "badgeText" : "Results",
-                    "messages" : [
-                        "1. Streitemberger | 2. Briggs - 18.059 | 3. Veldhuizen -18.476 | 4. Nogueira -36.012 | 5. Zimmerman -44.898 | 6. Jan Poleman -1:02.680 | 7. Boissier -1:11.334 | 8. Gijben -1:22.888 | 9. Hojan -1:22.968 | 10. Sandström -1:26.078"
-                    ]
-                }
-            ]
-        ]
-    },
-    {
-        "topic" : "IORA",
-        "items" : [
-            [
-                {
-                    "type" : "full",
-                    "messages" : [
-                        "Live on FTN, Thursdays at 9:00 PM ET"
-                    ]
-                }
-            ],  
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#6A15D1",
-                    "badgeText" : "Results",
-                    "messages" : [
-                        "1. Wilkerson | 2. Page -1.172 | 3. Mosteller 4.567 | 4. Schaffer -7.136 | 5. Benton -9.151 | 6. Malone -9.257 | 7. Maggio -9.308 | 8. Thurston -9.547 | 9. Dahari -10.230 | 10. Dyer -19.849"
-                    ]
-                }
-            ],  
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#FD007F",
-                    "badgeText" : "Points",
-                    "messages" : [
-                        "1. Mosteller (CHAMPION) | 2. Page -11 | 3. Wilkerson -26 | 4. Walker -67 | 5. Conklin -81 | 6. Benton -83 | 7, Thurston -91 | 8. Schaffer -109 | 9. Hancock =125 | 10. Frisch =149 | 11. Armstrong -216 | 12. Gregory -294"
-                    ]
-                }
-            ]
-        ]
-    },
-    {
-        "topic" : "EMEA",
-        "items" : [
-            [
-                {
-                    "type" : "full",
-                    "messages" : [
-                        "Live on FTN, Fridays at 2:20 PM ET"
-                    ]
-                }
-            ],
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#00092F",
-                    "badgeText" : "Schedule",
-                    "messages" : [
-                        "See you in 2027 S1!"
-                    ]
-                }
-            ],
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#0655f8",
-                    "badgeText" : "Results",
-                    "messages" : [
-                        "1. Saharov | 2. Athor -0.574 | 3. Cameron -2.376 | 4. Brough -22.390 | 5. Saastamoinen -22.911 | 6. Shutenko -52.921 | 7. Crowley -53.812 | 8. Khan -54.121 | 9. La Fisca -1:09.796 | 10. Matthies -1:09.955"
+                        "Week 2: Daytona International Speedway (Endurance Round)",
+                        "Week 3: Autódromo José Carlos Pace",
+                        "Week 4: Mount Panorama Circuit",
+                        "Week 5: Sebring International Raceway",
+                        "Week 6: Road America",
+                        "Week 7: Red Bull Ring",
+                        "Week 8: Silverstone Circuit (Endurance Round)",
+                        "Week 9: Watkins Glen International",
+                        "Week 10: Circuit Zolder",
+                        "Week 11: Autodromo Internazionale Enzo e Dino Ferrari",
+                        "Week 12: WeatherTech Raceway at Laguna Seca"
                     ]
                 }
             ]
@@ -130,7 +64,7 @@
                     "badgeColor" : "#FD131E",
                     "badgeText" : "Results",
                     "messages" : [
-                        "1. Saccocci | 2. Pressey -9.599 | 3. Kurdziel -19.767 | 4. Bryan Wiggins -30.833 | 5. Cope -1 | 6. Robert Wiggins -1 | 7. Partridge -1 | 8. Bitler -1 | 9. Gentry -1 | 10. Defore -1"
+                        "1. Kurdziel | 2. Bitler -0.775 | 3. Saccocci -1.042 | 4. Defore -2.817 | 5. Crumley -3.407 | 6. Robert Wiggins -4.938 | 7. Gracey -10.743 | 8. Bryan Wiggins -15.089 | 9. Schreckengost -16.731 | 10. Cope OUT"
                     ]
                 }
             ],
@@ -140,7 +74,7 @@
                     "badgeColor" : "#0151F2",
                     "badgeText" : "Points",
                     "messages" : [
-                        "1. Pressey 130 | 2. Saccocci 126 (-4) | 3. Partridge 120 (-10) | 4. Gracey 117 (-13) | 5. Kurdziel 116 (-14) | 6. Cope 113 (-17) | 7. Defore 109 (-21) | 8. Bryan Wiggins 108 (-22) | 9. Ansley 107 (-23) | 10. Gentry 99 (-31)"
+                        "1.Saccocci 166 | 2. Pressey 164 (-2) | 3. Kurdziel 163 (-3) | 4. Gracey 160 (-6) | 5. Partridge 155 (-11) | 6. Defore 153 (-13) | 7. Cope 152 152 (-14) | 8. Bryan Wiggins 144 (-22) | 9. Ansley 138 (-28) | 10. Gentry 137 (-29)"
                     ]
                 }
             ]
@@ -163,7 +97,7 @@
                     "badgeColor" : "#2608F1",
                     "badgeText" : "Results",
                     "messages" : [
-                        "1. Thurston | 2. Weeks -5.461 | 3. Benton -7.313 | 4. Clarino -12.528 | 5. Drucker -13.378 | 6. Drake -15.358 | 7. Holmes -19.899 | 8. Gorrell -26.174 | 9. Kallhoff -27.380 | 10. Rahman -29.222"
+                        "1. White | 2. Tigner -0.783 | 3. Chirri -1.157 | 4. Koontz -1.862 | 5. Kallhoff -2.068 | 6. Drucker -2.221 | 7. Bunkley -2.570 | 8. Coke -3.297 | 9. DiFilippi -3.873 | 10. Heath -4.279"
                     ]
                 }
             ]
@@ -178,60 +112,6 @@
                     "messages" : [
                         "CoY All-Star Race Live on FTN, Saturday December 5th at 8:25 PM ET",
                         "Shoutout to High Velocity TV on YouTube for the overlay"
-                    ]
-                }
-            ]
-        ]
-    },
-    {
-        "topic" : "WECHS",
-        "items" : [
-             [
-                {
-                    "type" : "full",
-                    "messages" : [
-                        "Live on FTN, Sundays at 1:00 PM ET every other week"
-                    ]
-                }
-            ],
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#184765",
-                    "badgeText" : "Schedule",
-                    "messages" : [
-                        "Race 4: Nürburgring Grand-Prix-Strecke (45 minutes)",
-                        "Finale: Circuit des 24 Heures du Mans (2.4 hours)"
-                    ]
-                }
-            ],
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#D4241C",
-                    "badgeText" : "P1 Results",
-                    "messages" : [
-                                "1. Stich | 2. Lund | 3. Sikdar | 4. Manning | 5. Coriglie"
-                    ]
-                }
-            ],
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#0568A9",
-                    "badgeText" : "P2 Results",
-                    "messages" : [
-                        "1. Justou | 2. Paiva | 3. McCurdy | 4. Carroll"
-                    ]
-                }
-            ],
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#F26402",
-                    "badgeText" : "GTE Results",
-                    "messages" : [
-                        "1. Streitemberger | 2. Alea | 3. Van Zelst | 4. Košút | 5. Castro"
                     ]
                 }
             ]
@@ -254,37 +134,18 @@
                     "badgeColor" : "#F6C607",
                     "badgeText" : "Schedule",
                     "messages" : [
-                        "Week 12: Sebring International Raceway"
-                    ]
-                }
-            ],
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#3250C4",
-                    "badgeText" : "P2 Results",
-                    "messages" : [
-                        "1. Khoury | 2. Kragtwijk -21.348 | 3. Benson -46.212 | 4. Souza -1:01.204 | 5. Coleman -1:09.210"
-                    ]
-                }
-            ],
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#55CF24",
-                    "badgeText" : "GT1 Results",
-                    "messages" : [
-                        "1. Simmons | 2. Birkiye -19.237 | 3. Runeson -1 | 4. Rankin -1 | 5. Schouteren -1"
-                    ]
-                }
-            ],
-            [
-                {
-                    "type" : "full-with-badge",
-                    "badgeColor" : "#F3A024",
-                    "badgeText" : "GT2 Results",
-                    "messages" : [
-                        "1. Stich | 2. Juul -3 | 3. Linck OUT"
+                        "Week 1: Road America",
+                        "Week 2: Charlotte Motor Speedway",
+                        "Week 3: Circuit Paul Ricard",
+                        "Week 4: Nürburgring Combined (4 Laps)",
+                        "Week 5: Daytona International Speedway (Endurance Round)",
+                        "Week 6: Road Atlanta",
+                        "Week 7: Circuit de Spa-Francorchamps",
+                        "Week 8: Mount Panorama Circuit",
+                        "Week 9: Watkins Glen International",
+                        "Week 10: Circuit des 24 Heures du Mans (Endurance Round)",
+                        "Week 11: Algarve International Circuit",
+                        "Week 12: Virginia International Raceway"
                     ]
                 }
             ]
