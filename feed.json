@@ -6,7 +6,7 @@
                 {
                     "type" : "full",
                     "messages" : [
-                        "You're watching the iRacing GTE Sprint Series on FTN",
+                        "You're watching the iRacing Proto/GT Challenge on FTN",
                         "Make sure to like and subscribe if you enjoy the content you are seeing on the FTN YouTube channel"
                     ]
                 }
@@ -44,6 +44,16 @@
                         "Week 12: WeatherTech Raceway at Laguna Seca"
                     ]
                 }
+            ],
+            [
+                {
+                    "type" : "full-with-badge",
+                    "badgeColor" : "#29A302",
+                    "badgeText" : "Results",
+                    "messages" : [
+                        "1. McHutchinson | 2. Colucci -5.110 | 3. Laurence -11.621 | 4. Nunez Engelsted -21.954 | 5. Casters -32.581 | 6. Mejak -35.329 | 7. Stumpf -59.987 | 8. Civan -1:02.471 | 9. Skare 1:04.154 | 10. Cheng-Kai Tai -1:15.603"
+                    ]
+                }
             ]
         ]
     },
@@ -64,7 +74,7 @@
                     "badgeColor" : "#FD131E",
                     "badgeText" : "Results",
                     "messages" : [
-                        "1. Kurdziel | 2. Bitler -0.775 | 3. Saccocci -1.042 | 4. Defore -2.817 | 5. Crumley -3.407 | 6. Robert Wiggins -4.938 | 7. Gracey -10.743 | 8. Bryan Wiggins -15.089 | 9. Schreckengost -16.731 | 10. Cope OUT"
+                        "1. Kent | 2. Robert Wiggins -0.784 | 3. Crump -1.255 | 4. Defore -1.706 | 5. Bryan Wiggins -2.618 | 6. Kurdziel -2.910 | 7. Mitchell -3.613 | 8. Saccocci -5.534 | 9. Pressey -1 | 10. English -1"
                     ]
                 }
             ],
@@ -74,7 +84,7 @@
                     "badgeColor" : "#0151F2",
                     "badgeText" : "Points",
                     "messages" : [
-                        "1.Saccocci 166 | 2. Pressey 164 (-2) | 3. Kurdziel 163 (-3) | 4. Gracey 160 (-6) | 5. Partridge 155 (-11) | 6. Defore 153 (-13) | 7. Cope 152 152 (-14) | 8. Bryan Wiggins 144 (-22) | 9. Ansley 138 (-28) | 10. Gentry 137 (-29)"
+                        "1.Saccocci 303 | 2. Kurdziel 201 (-1) | 3. Pressey 200 (-2) | 4. Defore 193 (-9) | 5. Gracey 190 (-12) | 6. Cope 186 (-16) | 7. Partridge 185 (-17) | 8. Bryan Wiggins 184 (-18) | 9. Ansley 168 (-34) | 10. Gentry 167 (-19)"
                     ]
                 }
             ]
@@ -97,21 +107,7 @@
                     "badgeColor" : "#2608F1",
                     "badgeText" : "Results",
                     "messages" : [
-                        "1. White | 2. Tigner -0.783 | 3. Chirri -1.157 | 4. Koontz -1.862 | 5. Kallhoff -2.068 | 6. Drucker -2.221 | 7. Bunkley -2.570 | 8. Coke -3.297 | 9. DiFilippi -3.873 | 10. Heath -4.279"
-                    ]
-                }
-            ]
-        ]
-    },
-    {
-        "topic" : "CoY",
-        "items" : [
-             [
-                {
-                    "type" : "full",
-                    "messages" : [
-                        "CoY All-Star Race Live on FTN, Saturday December 5th at 8:25 PM ET",
-                        "Shoutout to High Velocity TV on YouTube for the overlay"
+                        "1. Weeks | 2. Birrell -0.050 | 3. Thurston -0.308 | 4. White -2.972 | 5. Koontz -8.594 | 6. Combs -9.396 | 7. Tigner -11.733 | 8. Kovnot -12.555 | 9. Miller -12.572 | 10. Holmes -13.553"
                     ]
                 }
             ]
@@ -133,8 +129,7 @@
                     "type" : "full-with-badge",
                     "badgeColor" : "#F6C607",
                     "badgeText" : "Schedule",
-                    "messages" : [
-                        "Week 1: Road America",
+                    "messages" : [\
                         "Week 2: Charlotte Motor Speedway",
                         "Week 3: Circuit Paul Ricard",
                         "Week 4: Nürburgring Combined (4 Laps)",
