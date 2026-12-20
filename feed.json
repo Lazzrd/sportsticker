@@ -129,7 +129,7 @@
                     "type" : "full-with-badge",
                     "badgeColor" : "#F6C607",
                     "badgeText" : "Schedule",
-                    "messages" : [\
+                    "messages" : [
                         "Week 2: Charlotte Motor Speedway",
                         "Week 3: Circuit Paul Ricard",
                         "Week 4: Nürburgring Combined (4 Laps)",
