@@ -6,7 +6,7 @@
                 {
                     "type" : "full",
                     "messages" : [
-                        "You're watching the iRacing Proto/GT Challenge on FTN",
+                        "You're watching the iRacing GTE Sprint Series on FTN",
                         "Make sure to like and subscribe if you enjoy the content you are seeing on the FTN YouTube channel"
                     ]
                 }
@@ -31,7 +31,6 @@
                     "badgeColor" : "#0C280D",
                     "badgeText" : "Schedule",
                     "messages" : [
-                        "Week 2: Daytona International Speedway (Endurance Round)",
                         "Week 3: Autódromo José Carlos Pace",
                         "Week 4: Mount Panorama Circuit",
                         "Week 5: Sebring International Raceway",
@@ -141,6 +140,26 @@
                         "Week 10: Circuit des 24 Heures du Mans (Endurance Round)",
                         "Week 11: Algarve International Circuit",
                         "Week 12: Virginia International Raceway"
+                    ]
+                }
+            ],
+            [
+                {
+                    "type" : "full-with-badge",
+                    "badgeColor" : "#3250C4",
+                    "badgeText" : "P2 Results",
+                    "messages" : [
+                        "1. Roseborough | 2. Benson | 3. Thomas | 4. Simmons | 5. Kochnev"
+                    ]
+                }
+            ],
+            [
+                {
+                    "type" : "full-with-badge",
+                    "badgeColor" : "#55CF24",
+                    "badgeText" : "GT1 Results",
+                    "messages" : [
+                        "1. Raoul-Réa | 2. Runeson | 3. Montgomery | 4. Ritter | 5. Kosik"
                     ]
                 }
             ]
