@@ -124,7 +124,7 @@
                     "badgeColor" : "#3250C4",
                     "badgeText" : "P2 Results",
                     "messages" : [
-                        "1. Roseborough | 2. Benson | 3. Thomas | 4. Simmons | 5. Kochnev"
+                        "1. Kragtwijk | 2. Brongers OUT | 3. Van Der Vlist OUT | 4. Robinson OUT"
                     ]
                 }
             ],
@@ -134,10 +134,22 @@
                     "badgeColor" : "#55CF24",
                     "badgeText" : "GT1 Results",
                     "messages" : [
-                        "1. Raoul-Réa | 2. Runeson | 3. Montgomery | 4. Ritter | 5. Kosik"
+                        "1. Khoury | 2. Rankin -1 | 3. Tsaplin -1 | 4. Brunner -1 | 5. Kemp -1"
+                    ]
+                }
+            ],
+            [
+                {
+                    "type" : "full-with-badge",
+                    "badgeColor" : "#F3A024",
+                    "badgeText" : "GT2 Results",
+                    "messages" : [
+                        "1. Simmons | 2. Woods -2 | 3. Holloway -3"
                     ]
                 }
             ]
+        ]
+    },
         ]
     },
     {
